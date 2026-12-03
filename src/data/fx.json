@@ -1,12 +1,12 @@
 {
   "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.GBP+USD+AUD+SEK.EUR.SP00.A?lastNObservations=1&format=csvdata",
-  "fetchedAt": "2026-12-02T13:12:00Z",
-  "date": "2026-12-01",
+  "fetchedAt": "2026-12-03T17:25:26Z",
+  "date": "2026-12-03",
   "base": "EUR",
   "rates": {
-    "GBP": 0.83543,
-    "USD": 1.0907,
-    "AUD": 1.6403,
-    "SEK": 11.196
+    "GBP": 0.834,
+    "USD": 1.0827,
+    "AUD": 1.6363,
+    "SEK": 11.2225
   }
 }
