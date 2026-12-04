@@ -1,6 +1,6 @@
 {
   "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/",
-  "fetchedAt": "2026-11-03T13:06:54Z",
+  "fetchedAt": "2026-12-04T06:28:21Z",
   "countries": [
     "GR",
     "BG",
@@ -71,7 +71,7 @@
         "PT": 24665.51,
         "ES": 29750.29,
         "IT": 28495.76,
-        "EU27": 29350.19
+        "EU27": 29350.21
       },
       "notAvailable": []
     },
